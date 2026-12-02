@@ -24,7 +24,7 @@ def _thumb_cell(item_id: str) -> str:
 
 def _th(text: str) -> str:
     return (
-        f'<th style="background:#f0f0f0;padding:6px 10px;text-align:center;'
+        f'<th class="highlight-#f0f0f0" data-highlight-colour="#f0f0f0" style="background-color:#f0f0f0;padding:6px 10px;text-align:center;'
         f'white-space:nowrap;border:1px solid #ddd;">{text}</th>'
     )
 

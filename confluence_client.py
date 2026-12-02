@@ -130,7 +130,7 @@ def _country_table_html(country: str, items: list, id_col: str, show_thumbnail: 
     marks = marks or {}
     num_cols = 5 if show_thumbnail else 4
     country_header = (
-        f'<tr><td colspan="{num_cols}" style="background:#333333;color:#ffffff;'
+        f'<tr><td colspan="{num_cols}" class="highlight-#333333" data-highlight-colour="#333333" style="background-color:#333333;color:#ffffff;'
         f'text-align:center;font-weight:bold;padding:6px 10px;border:1px solid #ddd;">'
         f'{country}</td></tr>'
     )
